@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../extraction_examples"
+		},
+		{
+			"path": "../../../B&M/B&M documents/Price proposals"
+		},
+		{
+			"path": "../../../B&M/BmBackEnd"
+		}
+	],
+	"settings": {}
+}
